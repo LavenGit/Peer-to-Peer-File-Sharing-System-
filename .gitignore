@@ -1,0 +1,8 @@
+*.exe
+code/peer
+code/tracker
+port.txt
+peer1/
+peer2/
+peer3/
+*.part
